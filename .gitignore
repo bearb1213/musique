@@ -1,0 +1,77 @@
+# Fichiers compilés Java
+*.class
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+
+# Archives
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement
+.env
+.env.*
+
+# Fichiers de configuration locaux
+application-local.properties
+application-dev.properties
+
+# Rapports de tests
+surefire-reports/
+failsafe-reports/
+
+# Couverture de code
+coverage/
+jacoco.exec
+
+# Fichiers de base de données locaux
+*.db
+*.sqlite
+*.sqlite3
+
+application.properties

@@ -1,0 +1,11 @@
+musique.folder=C:/musique
+musique.extension=mp3
+
+rabbitmq.host=localhost
+rabbitmq.port=5672
+rabbitmq.username=admin
+rabbitmq.password=admin123
+
+rabbitmq.queue.extract=user.extract
+rabbitmq.queue.delete=user.delete
+rabbitmq.queue.log=user.log

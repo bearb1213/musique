@@ -1,0 +1,32 @@
+package mg.detele.config;
+
+import com.rabbitmq.client.ConnectionFactory;
+
+public class RabbitMQConfig {
+
+    private static final ConnectionFactory factory =
+            new ConnectionFactory();
+
+    static {
+
+        factory.setHost(
+                AppConfig.get("rabbitmq.host")
+        );
+
+        factory.setPort(
+                AppConfig.getInt("rabbitmq.port")
+        );
+
+        factory.setUsername(
+                AppConfig.get("rabbitmq.username")
+        );
+
+        factory.setPassword(
+                AppConfig.get("rabbitmq.password")
+        );
+    }
+
+    public static ConnectionFactory getFactory() {
+        return factory;
+    }
+}
